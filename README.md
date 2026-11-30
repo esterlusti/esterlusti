@@ -5,6 +5,8 @@
 I build production-grade backend systems by day and AI-powered products by night.  
 Currently at **SolarEdge** designing event-driven microservices in .NET Core — and actively exploring the world of LLM agents, MCP servers, and AI orchestration.
 
+🌐 **Live:** [cvsharp.co.il](https://cvsharp.co.il) · [mayeshrecipes.com](https://mayeshrecipes.com)
+
 ---
 
 ## What I'm working on
@@ -12,7 +14,7 @@ Currently at **SolarEdge** designing event-driven microservices in .NET Core —
 | Project | Description | Stack |
 |---------|-------------|-------|
 | 🍽️ **[Ma Yesh Recipes](https://mayeshrecipes.com)** | AI recipe generator — list what's in your fridge, get a full recipe | React · Node.js · Firebase · Netlify |
-| 📄 **CVSharp** *(coming soon)* | Helps junior developers write standout CVs using AI feedback | React · TypeScript · LLM |
+| 📄 **[CVSharp](https://cvsharp.co.il)** | AI CV review & rewrite — upload a CV, get a score and findings, then a rewritten one-page CV (PDF & Word) | Next.js · TypeScript · Firebase · OpenAI & Gemini · Netlify |
 
 ---
 
