@@ -15,6 +15,7 @@ Currently at **SolarEdge** designing event-driven microservices in .NET Core —
 |---------|-------------|-------|
 | 🍽️ **[Ma Yesh Recipes](https://mayeshrecipes.com)** | AI recipe generator — list what's in your fridge, get a full recipe | React · Node.js · Firebase · Netlify |
 | 📄 **[CVSharp](https://cvsharp.co.il)** | AI CV review & rewrite — upload a CV, get a score and findings, then a rewritten one-page CV (PDF & Word) | Next.js · TypeScript · Firebase · OpenAI & Gemini · Netlify |
+| 🌅 **[Bein Hashmashot](https://github.com/esterlusti/bein-hashmashot)** | Open-source library that closes a website on Shabbat and Jewish holidays, by sunset times in Israel — a script tag, a WordPress plugin, or server middleware. Zero dependencies, tested against Hebcal · [Live demo](https://esterlusti.github.io/bein-hashmashot/) | JavaScript · TypeScript · PHP · Netlify Edge · Cloudflare Workers |
 
 ---
 
